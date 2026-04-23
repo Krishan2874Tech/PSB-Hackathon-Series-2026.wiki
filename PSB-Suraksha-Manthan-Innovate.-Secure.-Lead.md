@@ -77,7 +77,7 @@ flowchart TD
 Clone the repository:
 
 bash
-git clone https://github.com/Krishan2874Tech/PSB-Hackathon-Series-2026.git
+git clone 
 
 bash
 npm install
