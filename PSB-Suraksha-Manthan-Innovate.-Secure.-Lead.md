@@ -53,7 +53,6 @@ Banks today face a dual responsibility:
 
 ## 📊 Flowchart (Tech → Challenges → Solutions)
 
-```mermaid
 flowchart TD
     A[Tech Stack] --> B[Challenges]
     B --> C[Solutions]
